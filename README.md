@@ -1,8 +1,8 @@
 # One Word Monday — respawn
 
 [![make.fun](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
-[![make.fun rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
-[![make.fun reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
+[![make.fun rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/taoma888/one-word-monday-respawn/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
+[![make.fun reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/taoma888/one-word-monday-respawn/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
 
 Entry for [One Word Monday](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92) as @tao-ma.
 
